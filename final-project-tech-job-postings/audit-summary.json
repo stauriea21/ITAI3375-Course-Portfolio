@@ -1,0 +1,15 @@
+{
+  "total_jobs_reviewed": 500,
+  "exact_duplicate_rows": 0,
+  "duplicate_job_ids": 0,
+  "duplicate_urls": 0,
+  "missing_salary": 303,
+  "missing_employment_type": 133,
+  "missing_city": 117,
+  "missing_country": 60,
+  "high_completeness": 99,
+  "medium_completeness": 340,
+  "low_completeness": 61,
+  "strict_filter_jobs_kept": 109,
+  "strict_filter_jobs_removed": 391
+}
